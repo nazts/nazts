@@ -124,8 +124,8 @@ Mi portafolio web personal, enfocado en desarrollo front-end con **React** y **T
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nazts&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nazts&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Top Languages" />
 
 <br/>
 
@@ -133,7 +133,7 @@ Mi portafolio web personal, enfocado en desarrollo front-end con **React** y **T
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=nazts&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nazts&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 
 </div>
 
