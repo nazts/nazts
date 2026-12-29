@@ -1,91 +1,31 @@
-<div align="center">
+# Hola, mi nombre es Luis Martinez
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2e9ef7&height=160&section=header&text=Luis%20Martinez&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="Luis Martinez" />
-</p>
-
-<b>Hola, mi nombre es Luis Martinez</b>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&width=520&lines=Automatizaci%C3%B3n;Creatividad;C%C3%B3digo;Disciplina" alt="Typing SVG" />
-</p>
-
-| | |
-|:---:|:---|
-| <img src="https://img.icons8.com/color/48/lightning-bolt.png" width="24" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
-| <img src="https://img.icons8.com/color/48/paint-palette.png" width="24" alt="paleta"> | Soy muy **creativo** |
-| <img src="https://img.icons8.com/color/48/dumbbell.png" width="24" alt="pesas"> | Amo el **gym** |
-| <img src="https://img.icons8.com/color/48/source-code.png" width="24" alt="código"> | Y la **programación** |
-
-</div>
+Me gusta automatizar procesos manuales para hacerlos rápidos y no perder tiempo.  
+Soy muy creativo.  
+Me gusta el gym.  
+Me gusta la programación.
 
 ---
 
-## Herramientas
+### Herramientas
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,postgres,linux" alt="HTML, CSS, JavaScript, TypeScript, Python, PostgreSQL y Linux" />
-</p>
-
----
-
-## Proyectos
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/nazts/Moni" target="_blank">
-  <img src="https://img.shields.io/badge/Moni-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="Moni" />
-</a>
-
-<b>Finanzas personales</b><br>
-App Android + Supabase
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/nazts/MailVault" target="_blank">
-  <img src="https://img.shields.io/badge/MailVault-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="MailVault" />
-</a>
-
-<b>Bóveda de correos</b><br>
-100% local y cifrada
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/nazts/HillsladeUpdateWebSite" target="_blank">
-  <img src="https://img.shields.io/badge/Hillslade-Ver%20muestra-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="Hillslade" />
-</a>
-
-<b>Muestra web</b><br>
-Rediseño moderno
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/nazts/TodoUtesa" target="_blank">
-  <img src="https://img.shields.io/badge/TodoUtesa-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="TodoUtesa" />
-</a>
-
-<b>Gestor de tareas</b><br>
-Pomodoro + Moodle
-
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/HTML-2E9EF7?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-2E9EF7?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/JavaScript-2E9EF7?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-2E9EF7?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-2E9EF7?style=flat-square&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/PostgreSQL-2E9EF7?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Linux-2E9EF7?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
 
 ---
 
-<div align="center">
+### Proyectos
 
-<a href="mailto:villarbmartinezl@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+- [**Moni**](https://github.com/nazts/Moni) — Finanzas personales. App Android con Supabase.
+- [**MailVault**](https://github.com/nazts/MailVault) — Bóveda de correos 100% local y cifrada.
+- [**Hillslade**](https://github.com/nazts/HillsladeUpdateWebSite) — Muestra de rediseño web moderno.
+- [**TodoUtesa**](https://github.com/nazts/TodoUtesa) — Gestor de tareas con Pomodoro y Moodle.
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+---
 
-</div>
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" width="420" />
