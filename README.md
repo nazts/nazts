@@ -15,11 +15,11 @@
 
 ## 🚀 Sobre mí
 
-Soy **desarrollador Full-Stack** de República Dominicana 🇩🇴 y actualmente trabajo en **Enpower Solar** ☀️, donde construyo herramientas internas para automatizar la gestión de facturas eléctricas, el monitoreo de plantas solares y el envío de reportes.
+Soy **desarrollador Full-Stack** de República Dominicana 🇩🇴. Actualmente **trabajo para la empresa Enpower Solar ☀️**, donde desarrollo el sistema de monitoreo de plantas solares y la gestión de facturas eléctricas, además de paneles internos y envío de reportes automatizados.
 
 Me gusta convertir procesos manuales en soluciones automatizadas: paneles web, apps, scraping, integraciones con APIs y utilidades para el día a día.
 
-- 🔭 Actualmente trabajando en **sistemas de monitoreo solar** y facturación eléctrica
+- 🔭 Actualmente trabajando en el **sistema de monitoreo de plantas solares** en Enpower Solar
 - 💬 Pregúntame por **Python, JavaScript/TypeScript, PostgreSQL y automatización**
 - ⚡ Dato curioso: mis proyectos favoritos son los que ahorran horas de trabajo repetitivo
 
@@ -43,12 +43,12 @@ Me gusta convertir procesos manuales en soluciones automatizadas: paneles web, a
 <tr>
 <td width="50%" valign="top">
 
-### ☀️ Sistema Enpower Solar
-Sistema interno para la gestión de facturas eléctricas (Edenorte/Edesur), monitoreo de plantas solares y envío de reportes por Telegram.
+### ☀️ Sistema de monitoreo — Enpower Solar
+Sistema de monitoreo de plantas solares y gestión de facturas eléctricas para **Enpower Solar**: automatización con Python, PostgreSQL y bots de Telegram.
 
-**Stack:** Python · PostgreSQL · Linux
+**Stack:** Python · PostgreSQL · Linux · Telegram
 
-[👉 Ver proyecto](https://github.com/nazts/EnpowerSolarEdeFacturas)
+*Proyecto privado (trabajo para la empresa)*
 
 </td>
 <td width="50%" valign="top">
@@ -57,6 +57,8 @@ Sistema interno para la gestión de facturas eléctricas (Edenorte/Edesur), moni
 App de finanzas personales en Android con Supabase: gastos, cuentas, presupuestos, notificaciones y captura de movimientos.
 
 **Stack:** Python · PostgreSQL
+
+> 📥 Repositorio público para **revisión**: puedes subir cambios en un **fork o rama** y abrir un **Pull Request**. Solo el autor acepta y hace el merge — **no se permite merge directo**.
 
 [👉 Ver proyecto](https://github.com/nazts/Moni)
 
@@ -76,11 +78,11 @@ Bóveda local y **cifrada** para guardar tus cuentas de correo con interfaz web.
 <td width="50%" valign="top">
 
 ### 🏡 Hillslade
-Rediseño y actualización del sitio web de Hillslade con una interfaz moderna y responsiva.
+**Muestra pública** del rediseño del sitio web de Hillslade: diseño moderno y responsivo.
 
 **Stack:** TypeScript · HTML · CSS
 
-[👉 Ver proyecto](https://github.com/nazts/HillsladeUpdateWebSite)
+[👉 Ver muestra](https://github.com/nazts/HillsladeUpdateWebSite)
 
 </td>
 </tr>
