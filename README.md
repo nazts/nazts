@@ -12,10 +12,10 @@
 
 | | |
 |:---:|:---|
-| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/lightning-charge-fill.svg" width="22" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
-| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/palette-fill.svg" width="22" alt="paleta"> | Soy muy **creativo** |
-| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/heart-pulse.svg" width="22" alt="pesas"> | Amo el **gym** |
-| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/code-slash.svg" width="22" alt="código"> | Y la **programación** |
+| <img src="https://img.icons8.com/color/48/lightning-bolt.png" width="24" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
+| <img src="https://img.icons8.com/color/48/paint-palette.png" width="24" alt="paleta"> | Soy muy **creativo** |
+| <img src="https://img.icons8.com/color/48/dumbbell.png" width="24" alt="pesas"> | Amo el **gym** |
+| <img src="https://img.icons8.com/color/48/source-code.png" width="24" alt="código"> | Y la **programación** |
 
 </div>
 
