@@ -9,23 +9,34 @@ Me gusta la programación.
 
 ### Herramientas
 
-<img src="https://img.shields.io/badge/HTML-2E9EF7?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-2E9EF7?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/JavaScript-2E9EF7?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-2E9EF7?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Python-2E9EF7?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/PostgreSQL-2E9EF7?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/Linux-2E9EF7?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,postgres,linux" alt="HTML, CSS, JavaScript, TypeScript, Python, PostgreSQL y Linux" />
+</p>
 
 ---
 
 ### Proyectos
 
-- [**Moni**](https://github.com/nazts/Moni) — Finanzas personales. App Android con Supabase.
-- [**MailVault**](https://github.com/nazts/MailVault) — Bóveda de correos 100% local y cifrada.
-- [**Hillslade**](https://github.com/nazts/HillsladeUpdateWebSite) — Muestra de rediseño web moderno.
-- [**TodoUtesa**](https://github.com/nazts/TodoUtesa) — Gestor de tareas con Pomodoro y Moodle.
+| Proyecto | Descripción |
+|---|---|
+| [**Moni**](https://github.com/nazts/Moni) | Finanzas personales · app Android con Supabase |
+| [**MailVault**](https://github.com/nazts/MailVault) | Bóveda de correos 100% local y cifrada |
+| [**Hillslade**](https://github.com/nazts/HillsladeUpdateWebSite) | Muestra de rediseño web moderno |
+| [**TodoUtesa**](https://github.com/nazts/TodoUtesa) | Gestor de tareas con Pomodoro y Moodle |
 
 ---
 
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" width="420" />
+### GitHub Stats
+
+<p>
+  <img src="https://github-readme-stats.shion.dev/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=nazts&layout=compact&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="Top Languages" />
+</p>
+
+<p>
+  <img src="https://streak-stats.demolab.com/?user=nazts&theme=tokyonight&hide_border=true&locale=es" alt="Streak" />
+</p>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=nazts&label=visitas&color=2E9EF7&style=flat-square" alt="Visitas" />
+</p>
