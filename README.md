@@ -12,10 +12,10 @@
 
 | | |
 |:---:|:---|
-| <img src="https://api.iconify.design/ph:lightning-fill.svg?color=%23f59e0b&width=22" width="22" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
-| <img src="https://api.iconify.design/ph:palette-fill.svg?color=%238b5cf6&width=22" width="22" alt="paleta"> | Soy muy **creativo** |
-| <img src="https://api.iconify.design/ph:barbell-fill.svg?color=%23ef4444&width=22" width="22" alt="pesas"> | Amo el **gym** |
-| <img src="https://api.iconify.design/ph:code-fill.svg?color=%232e9ef7&width=22" width="22" alt="código"> | Y la **programación** |
+| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/lightning-charge-fill.svg" width="22" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
+| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/palette-fill.svg" width="22" alt="paleta"> | Soy muy **creativo** |
+| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/heart-pulse.svg" width="22" alt="pesas"> | Amo el **gym** |
+| <img src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/icons/code-slash.svg" width="22" alt="código"> | Y la **programación** |
 
 </div>
 
