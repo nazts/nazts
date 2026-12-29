@@ -17,11 +17,10 @@
 
 Soy **desarrollador Full-Stack** de República Dominicana 🇩🇴 y actualmente trabajo en **Enpower Solar** ☀️, donde construyo herramientas internas para automatizar la gestión de facturas eléctricas, el monitoreo de plantas solares y el envío de reportes.
 
-Me gusta convertir procesos manuales en soluciones automatizadas: bots de Telegram, scraping, integraciones con APIs, paneles web y utilidades para el día a día.
+Me gusta convertir procesos manuales en soluciones automatizadas: paneles web, apps, scraping, integraciones con APIs y utilidades para el día a día.
 
 - 🔭 Actualmente trabajando en **sistemas de monitoreo solar** y facturación eléctrica
-- 🌱 Aprendiendo **Kotlin / Android**, ciberseguridad y arquitecturas de backend
-- 💬 Pregúntame por **Python, FastAPI, automatización y bots de Telegram**
+- 💬 Pregúntame por **Python, JavaScript/TypeScript, PostgreSQL y automatización**
 - ⚡ Dato curioso: mis proyectos favoritos son los que ahorran horas de trabajo repetitivo
 
 <br/>
@@ -31,16 +30,7 @@ Me gusta convertir procesos manuales en soluciones automatizadas: bots de Telegr
 <div align="center">
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,kotlin,html,css" alt="languages" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,react,nextjs,postgres,mysql,sqlite,redis" alt="stack" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,bash,flask,androidstudio" alt="tools" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=telegram,vite,tailwind,figma,vscode" alt="others" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,postgres,linux" alt="HTML, CSS, JavaScript, TypeScript, Python, PostgreSQL y Linux" />
 </p>
 
 </div>
@@ -53,22 +43,22 @@ Me gusta convertir procesos manuales en soluciones automatizadas: bots de Telegr
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 BotDescarga
-Bot de **Telegram** que descarga videos de **Instagram, TikTok, YouTube, Facebook y X** sin marca de agua, en alta calidad, usando `yt-dlp`.
+### ☀️ Sistema Enpower Solar
+Sistema interno para la gestión de facturas eléctricas (Edenorte/Edesur), monitoreo de plantas solares y envío de reportes por Telegram.
 
-**Stack:** Python · Telegram · yt-dlp
+**Stack:** Python · PostgreSQL · Linux
 
-[👉 Ver proyecto](https://github.com/nazts/BotDescarga)
+[👉 Ver proyecto](https://github.com/nazts/EnpowerSolarEdeFacturas)
 
 </td>
 <td width="50%" valign="top">
 
-### 💰 FinanzasAgenteJS
-Asistente de **finanzas personales en Telegram** con IA y la regla **50/30/20** para organizar tus ingresos.
+### 💰 Moni
+App de finanzas personales en Android con Supabase: gastos, cuentas, presupuestos, notificaciones y captura de movimientos.
 
-**Stack:** Node.js · Telegram · ESM
+**Stack:** Python · PostgreSQL
 
-[👉 Ver proyecto](https://github.com/nazts/FinanzasAgenteJS)
+[👉 Ver proyecto](https://github.com/nazts/Moni)
 
 </td>
 </tr>
@@ -78,41 +68,39 @@ Asistente de **finanzas personales en Telegram** con IA y la regla **50/30/20** 
 ### 🔐 MailVault
 Bóveda local y **cifrada** para guardar tus cuentas de correo con interfaz web. 100% local y sin nube.
 
-**Stack:** Python · Bootstrap 5
+**Stack:** Python · HTML · CSS · JavaScript
 
 [👉 Ver proyecto](https://github.com/nazts/MailVault)
 
 </td>
 <td width="50%" valign="top">
 
-### 📚 TodoUtesa
-Gestor de tareas personales con **Pomodoro**, calendario, notas, sincronización con Moodle (UTESA), bot de Telegram y Google Calendar/Tasks.
+### 🏡 Hillslade
+Rediseño y actualización del sitio web de Hillslade con una interfaz moderna y responsiva.
 
-**Stack:** Python · Telegram · Moodle
+**Stack:** TypeScript · HTML · CSS
 
-[👉 Ver proyecto](https://github.com/nazts/TodoUtesa)
+[👉 Ver proyecto](https://github.com/nazts/HillsladeUpdateWebSite)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🦷 LeadScraping
-Script de Python que busca **negocios de un nicho** (por defecto clínicas dentales) por región y detecta los que **no tienen sitio web**, para prospección de clientes.
+### 📚 TodoUtesa
+Gestor de tareas personales con **Pomodoro**, calendario, notas, sincronización con Moodle (UTESA) y bot de Telegram.
 
-**Stack:** Python · Apify
+**Stack:** Python · HTML · CSS · JavaScript
 
-[👉 Ver proyecto](https://github.com/nazts/LeadScraping)
+[👉 Ver proyecto](https://github.com/nazts/TodoUtesa)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎨 Portafolio-Luis
-Mi portafolio web personal, enfocado en desarrollo front-end con **React** y **Tailwind CSS**.
+### 📁 Todos mis repositorios
+Explora el resto de proyectos, experimentos y utilidades.
 
-**Stack:** HTML · React · Tailwind
-
-[👉 Ver proyecto](https://github.com/nazts/Portafolio-Luis)
+[👉 Ver repositorios](https://github.com/nazts?tab=repositories)
 
 </td>
 </tr>
