@@ -1,140 +1,97 @@
 <div align="center">
 
-<h1>Hola, soy Luis Martinez 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:2e9ef7&height=160&section=header&text=Luis%20Martinez&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="Luis Martinez" />
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=2E9EF7&width=560&lines=Desarrollador+Full-Stack;Automatizaci%C3%B3n+con+Python;Bots+de+Telegram+%F0%9F%A4%96;Energ%C3%ADa+Solar+%E2%98%80%EF%B8%8F" alt="Typing SVG" />
+<b>Hola, mi nombre es Luis Martinez</b>
 
-<img src="https://komarev.com/ghpvc/?username=nazts&label=Visitas&color=2E9EF7&style=for-the-badge" alt="Views" />
+<script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></script>
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:villarbmartinezl@gmail.com)
-[![Portafolio](https://img.shields.io/badge/Portafolio-2E9EF7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazts/Portafolio-Luis)
+<p style="font-size:18px;line-height:1.7">
+  <i class="bi bi-lightning-charge-fill" style="color:#f59e0b"></i> Me gusta <b>automatizar procesos manuales</b> para hacerlos rápidos y <b>no perder tiempo</b><br>
+  <i class="bi bi-palette-fill" style="color:#8b5cf6"></i> Soy muy <b>creativo</b><br>
+  <i class="bi bi-barbell-fill" style="color:#ef4444"></i> Amo el <b>gym</b><br>
+  <i class="bi bi-code-slash" style="color:#2e9ef7"></i> Y la <b>programación</b>
+</p>
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&width=520&lines=Automatizaci%C3%B3n;Creatividad;C%C3%B3digo;Disciplina" alt="Typing SVG" />
+</p>
 
 </div>
 
 ---
 
-## 🚀 Sobre mí
+## Herramientas
 
-Soy **desarrollador Full-Stack** de República Dominicana 🇩🇴. Actualmente **trabajo para la empresa Enpower Solar ☀️**, donde desarrollo el sistema de monitoreo de plantas solares y la gestión de facturas eléctricas, además de paneles internos y envío de reportes automatizados.
-
-Me gusta convertir procesos manuales en soluciones automatizadas: paneles web, apps, scraping, integraciones con APIs y utilidades para el día a día.
-
-- 🔭 Actualmente trabajando en el **sistema de monitoreo de plantas solares** en Enpower Solar
-- 💬 Pregúntame por **Python, JavaScript/TypeScript, PostgreSQL y automatización**
-- ⚡ Dato curioso: mis proyectos favoritos son los que ahorran horas de trabajo repetitivo
-
-<br/>
-
-## 🛠️ Tecnologías y herramientas
-
-<div align="center">
-
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,postgres,linux" alt="HTML, CSS, JavaScript, TypeScript, Python, PostgreSQL y Linux" />
 </p>
 
-</div>
+---
 
-<br/>
-
-## 📌 Proyectos destacados
+## Proyectos
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### ☀️ Sistema de monitoreo — Enpower Solar
-Sistema de monitoreo de plantas solares y gestión de facturas eléctricas para **Enpower Solar**: automatización con Python, PostgreSQL y bots de Telegram.
+<a href="https://github.com/nazts/Moni" target="_blank">
+  <img src="https://img.shields.io/badge/Moni-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="Moni" />
+</a>
 
-**Stack:** Python · PostgreSQL · Linux · Telegram
-
-*Proyecto privado (trabajo para la empresa)*
+<b>Finanzas personales</b><br>
+App Android + Supabase
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 💰 Moni
-App de finanzas personales en Android con Supabase: gastos, cuentas, presupuestos, notificaciones y captura de movimientos.
+<a href="https://github.com/nazts/MailVault" target="_blank">
+  <img src="https://img.shields.io/badge/MailVault-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="MailVault" />
+</a>
 
-**Stack:** Python · PostgreSQL
-
-> 📥 Repositorio público para **revisión**: puedes subir cambios en un **fork o rama** y abrir un **Pull Request**. Solo el autor acepta y hace el merge — **no se permite merge directo**.
-
-[👉 Ver proyecto](https://github.com/nazts/Moni)
+<b>Bóveda de correos</b><br>
+100% local y cifrada
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 🔐 MailVault
-Bóveda local y **cifrada** para guardar tus cuentas de correo con interfaz web. 100% local y sin nube.
+<a href="https://github.com/nazts/HillsladeUpdateWebSite" target="_blank">
+  <img src="https://img.shields.io/badge/Hillslade-Ver%20muestra-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="Hillslade" />
+</a>
 
-**Stack:** Python · HTML · CSS · JavaScript
-
-[👉 Ver proyecto](https://github.com/nazts/MailVault)
-
-</td>
-<td width="50%" valign="top">
-
-### 🏡 Hillslade
-**Muestra pública** del rediseño del sitio web de Hillslade: diseño moderno y responsivo.
-
-**Stack:** TypeScript · HTML · CSS
-
-[👉 Ver muestra](https://github.com/nazts/HillsladeUpdateWebSite)
+<b>Muestra web</b><br>
+Rediseño moderno
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="50%" align="center">
 
-### 📚 TodoUtesa
-Gestor de tareas personales con **Pomodoro**, calendario, notas, sincronización con Moodle (UTESA) y bot de Telegram.
+<a href="https://github.com/nazts/TodoUtesa" target="_blank">
+  <img src="https://img.shields.io/badge/TodoUtesa-Ver%20proyecto-2E9EF7?style=for-the-badge&logo=github&logoColor=white" alt="TodoUtesa" />
+</a>
 
-**Stack:** Python · HTML · CSS · JavaScript
-
-[👉 Ver proyecto](https://github.com/nazts/TodoUtesa)
-
-</td>
-<td width="50%" valign="top">
-
-### 📁 Todos mis repositorios
-Explora el resto de proyectos, experimentos y utilidades.
-
-[👉 Ver repositorios](https://github.com/nazts?tab=repositories)
+<b>Gestor de tareas</b><br>
+Pomodoro + Moodle
 
 </td>
 </tr>
 </table>
 
-<br/>
-
-## 📊 Estadísticas de GitHub
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=nazts&layout=compact&theme=tokyonight&hide_border=true&locale=es&langs_count=8" alt="Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=nazts&theme=tokyonight&hide_border=true&locale=es" alt="Streak" />
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nazts&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
-
-</div>
-
-<br/>
-
 ---
 
 <div align="center">
 
-### ✨ Gracias por pasar
+<a href="mailto:villarbmartinezl@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-[![Repos](https://img.shields.io/badge/Repositorios-2E9EF7?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nazts?tab=repositories)
+</div>
+
+<div align="center">
+
+<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 
 </div>
