@@ -6,18 +6,16 @@
 
 <b>Hola, mi nombre es Luis Martinez</b>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"></script>
-
-<p style="font-size:18px;line-height:1.7">
-  <i class="bi bi-lightning-charge-fill" style="color:#f59e0b"></i> Me gusta <b>automatizar procesos manuales</b> para hacerlos rápidos y <b>no perder tiempo</b><br>
-  <i class="bi bi-palette-fill" style="color:#8b5cf6"></i> Soy muy <b>creativo</b><br>
-  <i class="bi bi-barbell-fill" style="color:#ef4444"></i> Amo el <b>gym</b><br>
-  <i class="bi bi-code-slash" style="color:#2e9ef7"></i> Y la <b>programación</b>
-</p>
-
-<p>
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2E9EF7&width=520&lines=Automatizaci%C3%B3n;Creatividad;C%C3%B3digo;Disciplina" alt="Typing SVG" />
 </p>
+
+| | |
+|:---:|:---|
+| <img src="https://api.iconify.design/ph:lightning-fill.svg?color=%23f59e0b&width=22" width="22" alt="rayo"> | Me gusta **automatizar procesos manuales** para hacerlos rápidos y **no perder tiempo** |
+| <img src="https://api.iconify.design/ph:palette-fill.svg?color=%238b5cf6&width=22" width="22" alt="paleta"> | Soy muy **creativo** |
+| <img src="https://api.iconify.design/ph:barbell-fill.svg?color=%23ef4444&width=22" width="22" alt="pesas"> | Amo el **gym** |
+| <img src="https://api.iconify.design/ph:code-fill.svg?color=%232e9ef7&width=22" width="22" alt="código"> | Y la **programación** |
 
 </div>
 
@@ -87,10 +85,6 @@ Pomodoro + Moodle
 <a href="mailto:villarbmartinezl@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
-
-</div>
-
-<div align="center">
 
 <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=nazts&show_icons=true&theme=tokyonight&hide_border=true&locale=es&include_all_commits=true&count_private=true" alt="GitHub Stats" />
 
