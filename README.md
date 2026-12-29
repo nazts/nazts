@@ -1,9 +1,10 @@
 # Hola, mi nombre es Luis Martinez
 
-Me gusta automatizar procesos manuales para hacerlos rápidos y no perder tiempo.  
-Soy muy creativo.  
-Me gusta el gym.  
-Me gusta la programación.
+Me gusta automatizar los procesos manuales para hacerlos rápidos y no perder tiempo,  
+porque cada minuto que se repite es un minuto que se pierde.  
+Soy muy creativo y me gusta crear de todo.  
+Me gusta el gym, la programación y crear entornos inteligentes  
+donde las ideas se vuelven realidad.
 
 ---
 
